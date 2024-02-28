@@ -1,0 +1,7 @@
+- [Localization 101](https://lokalise.com/blog/vue-i18n/)
+- [localization in vuetify](https://vuetifyjs.com/en/features/internationalization/#getting-started)
+- [Cypress and Cucumber BDD](https://www.browserstack.com/guide/how-to-run-cypress-cucumber-test)
+- [Vuetify components](https://vuetifyjs.com/en/components/all/#containment)
+- [fixing lint errors](https://github.com/wellyshen/react-cool-starter/issues/105)
+- [binding localization works better sometimes](https://stackoverflow.com/questions/60779789/changing-locale-dynamically-in-vue-app-doesnt-update-translated-values-on-pages)
+- [ChatGPT](https://chat.openai.com/) (helped me to understand  the difference between `this.$root.$i18n.locale` and `this.$i18n.locale`)
